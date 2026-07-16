@@ -1,0 +1,16 @@
+symbol: MSFT
+start_date: "2025-01-01"
+end_date: "2026-07-15"
+strategy_type: rsi
+rsi_window: 14
+rsi_lower: 30.0
+rsi_upper: 70.0
+capital: 20000.0
+fee_type: percentage
+fee_value: 0.0015
+slippage_type: fixed
+slippage_coef: 0.001
+log_level: DEBUG
+log_file: logs/test_run.log
+json_log_file: logs/test_run.json
+export_path: outputs/msft_run
